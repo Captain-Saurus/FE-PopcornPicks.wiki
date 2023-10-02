@@ -1,4 +1,4 @@
-## useHasClickOutSideWithModal
+## useHasClickOutSideWithModal()
 
  **Edit by pangkyu (23.10.03)** <br/>
 
@@ -15,6 +15,10 @@ import React, { useEffect } from "react";
 import { useDispatch } from "react-redux";
 import { closeModal } from "../store/modules/modalReducer";
 
+/**
+@params wrapperRef 
+div에서 ref를 사용한 값을 인자로 받는다. 
+*/
 const useHasClickOutSideWithModal = (
   wrapperRef: React.RefObject<HTMLDivElement>
 ) => {
@@ -42,6 +46,8 @@ import useHasClickOutSideWithModal from "../hooks/useHasClickOutsideWithModal";
 
 let wrapperRef = useRef<HTMLDivElement | null>(null);
 useHasClickOutSideWithModal(wrapperRef);
+
+<ReservationSection ref={wrapperRef}/>
 ```
 
 **사용 예시 화면**<br/>
